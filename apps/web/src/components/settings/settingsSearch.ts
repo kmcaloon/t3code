@@ -1254,9 +1254,6 @@ const SETTINGS_SEARCH_ITEMS = [
     id: "provider-auto-update",
     title: msg("Automatically update provider CLIs"),
     to: "/settings/providers",
-    searchTerms: [
-      msg("auto update upgrade install newer cli versions codex claude cursor opencode background"),
-    ],
     providerSettingsOnly: true,
   },
   {
